@@ -1,2 +1,4 @@
-working on this ignore it #yup
-<img width="736" height="552" alt="image" src="https://github.com/user-attachments/assets/de10ea9d-258e-4428-97b4-67b45d5bd015" />
+# "Hm... you ever notice the sign that says 'Delictable?'"
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9f3c6286-f261-4060-812b-476a38a0559b" />
+> [!WARNING]
+> I'm a heavy kin of Sprout and prefer if yumeshippers dni!
