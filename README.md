@@ -27,6 +27,8 @@ Proshippers and Darkshippers DNI!!
 
 I can be a bit reactive sometimes, sorry if I get angry.
 
+If you're self diagnosing without significant amounts of proof I'd also prefer if you DNI, sorry.
+
 Uhh,, I believe that's it! Hooray!!
 
 
